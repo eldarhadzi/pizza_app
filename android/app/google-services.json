@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "261302328281",
+    "project_id": "pizza-delivery-app-f28f7",
+    "storage_bucket": "pizza-delivery-app-f28f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261302328281:android:12facd86467aa449c3d7c8",
+        "android_client_info": {
+          "package_name": "com.example.pizza_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAa39JSDblnTi0ddSgz-ek8wDtKYGSA66Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,50 @@
+name: pizza_app
+description: "A new Flutter project."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  firebase_core: ^2.16.0
+
+  bloc: ^8.1.2
+  flutter_bloc: ^8.1.3
+  equatable: ^2.0.5
+
+  cupertino_icons: ^1.0.8
+
+  font_awesome_flutter: ^10.12.0
+
+  user_repository:
+    path: packages/user_repository
+
+  public_repository:
+    path: packages/public_repository
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+  
+
+flutter:
+  uses-material-design: true
+
+  assets:
+  - assets/images/
+  - assets/icons/
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: "AppIcon"
+  image_path: "assets/icons/pizza_icon.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true
+
